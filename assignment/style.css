@@ -1,0 +1,160 @@
+body{
+    background-color: #394046;
+    max-height: fit-content;
+}
+nav {
+    background-color: #5f7285;
+    margin: 0px;
+    padding:0px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 50px;
+    width: 100%;
+}
+
+.content{
+    font-size: 25px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+nav ul li{
+    list-style-type:none;
+    font-size: 20px;
+    padding: 10px;
+
+}
+nav ul li a{
+    color: black;
+    text-decoration: none;
+    font-weight: 525;
+    font-size: 26px;
+}
+
+
+nav ul li:hover {
+    
+    border-radius: 40px;
+}
+
+nav button{
+    background-color: yellow;
+    padding: 15px;
+    border-radius: 40px;
+    font-size: 30px;
+    font-weight: 600;
+    border: none;
+}
+
+nav button:hover{
+    background-color: white;
+    color: rgb(184, 132, 18);
+}
+
+nav ul li a:hover {
+    color: rgb(184, 132, 18);
+    font-weight: 650;
+    cursor: pointer;
+}
+
+/* styling of the body */
+.home{
+    display: flex;
+    margin: 0px;
+    padding:30px;
+    width: 100%;
+    justify-content: space-between;
+
+}
+
+.left-side{
+    
+    width: 50%;
+}
+
+.heading, .logo, .paragraph {
+    width: 80%;
+}
+
+
+.heading h1{
+    font-size: 20px;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 0px;
+    margin-top: 80px;
+}
+
+.logo h1{
+    color: white;
+    font-size: 80px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+hr{
+    
+    border: none;
+    height: 2px;
+    background-color: rgb(93, 91, 91);
+    align-items: start;
+    width: 60%;
+    margin-left: 0px;
+}
+
+
+.paragraph{
+    color: white;
+    line-height: 1.5rem;
+    width: 80%;
+}
+
+
+.explore-button button{
+    padding: 15px;
+    background-color:#394046 ;
+    border: 1px solid rgb(93, 91, 91);
+    border-radius: 50px;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.852);
+    font-weight: 550;
+    
+}
+
+.arrow{
+    background-color: #394046;
+    font-size: 2rem;
+}
+
+.explore-button button:hover, .explore-button span:hover{
+    background-color: white;
+    color: black;
+}
+
+/* right side with image */
+
+.right-side{
+    width: 50%;
+}
+
+
+
+.right-side img{
+    width: auto;
+    height: 100%;
+    padding: 0px;
+    margin: auto;
+    border: none;
+    border-radius: 50px;
+}
+
